@@ -27,7 +27,7 @@
 
 ## 🎓 Certificaciones y Diplomas:
 
-Estos son algunos de mis logros como programador:
+Estos son algunos de mis logros como programador y ethical hacker:
 (Y vienen más...)
 
 📄 **[Ver todos mis diplomas →](./Diplomas.md)**
